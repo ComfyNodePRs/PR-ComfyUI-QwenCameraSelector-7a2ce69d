@@ -17,7 +17,7 @@ This node allows you to select **azimuth, elevation, and distance** for the came
 cd Comfyui/custom_nodes
 git clone https://github.com/TheMadDoctor007/ComfyUI-QwenCameraSelector.git
 
-Launch or restart ComfyUI. The node will appear under:
+Launch or restart ComfyUI. The node will appear under: Camera > Qwen
 
 Usage
 
